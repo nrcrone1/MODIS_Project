@@ -38,11 +38,12 @@ MODIS_Project/
 
 1. Download the Data and Code folders from this repository
 2. The file structure must remain unchanged. The python script uses relative paths to find the Data folder
-3. Install the required Python libraries. All of the necessary libraries can be installed using the following:
+3. Download the [GSHHS_shp](https://olddominion-my.sharepoint.com/:f:/r/personal/ncron001_odu_edu/Documents/GSHHS_shp?d=w094a8d5ddec2490aba7d8db16bb2d714&csf=1&web=1&e=aPubY9) folder from OneDrive and place it into the Data folder
+4. Install the required Python libraries. All of the necessary libraries can be installed using the following:
 ```text
 conda install numpy scipy matplotlib geopandas shapely pyproj
 ```
-4. Open the `Code` folder and run `final_project_figures.py`
+5. Open the `Code` folder and run `final_project_figures.py`
 
 ## Data Reproducibility 
 The code provided in `final_project_figures.py` performs all of the python-based data analysis featured in the report for this project. The polygons used to define the study regions around the Caicos platforms were generated using QGIS, a free and open-source GIS software. These polygons are used to mask the TSS data in python, and the resulting matrices were exported to QGIS to produce the final figures. The polygons are available in the `Caicos.gpkg` geopackage and exported TSS files are available in under `/Code/TSS rasters/`.
