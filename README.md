@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 \# MODIS Project
 
 \## Project title: Using MODIS imagery to improve understanding of storm-induced sediment processes on carbonate platforms
