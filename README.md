@@ -12,8 +12,7 @@ This project utilizes MODIS satellite imagery to estimate sediment suspension be
 
 ## Central Question / Objective
 The objective of this project is to characterize TCs that pass the Caicos platform based on their capacity to resuspend and transport sediment around the platform. In doing so, I aim to answer the following question:
-1. What characteristics of tropical cyclones promote sediment suspension on
-    the Caicos carbonate platform?
+What characteristics of tropical cyclones promote sediment suspension on the Caicos platform?
    
 I hypothesize that since tropical cyclones have counterclockwise winds, storms that pass on the south of the platform will generate onshore-directed winds which promote sediment resuspension.
 
