@@ -46,8 +46,11 @@ MODIS_Project/
 │   ├── Caicos_Rrs667_2017_ASO.mat
 │   ├── ibtracs_storms_2002_to_2020.mat
 │   └── Caicos.gpkg
+│   └── GSHHS_shp
+│   └── TSS rasters
 └── Code/
-    └── final_project_figures.py
+    └── final_project_scipt.py
+
 ```
 
 ## How to run
@@ -56,7 +59,7 @@ MODIS_Project/
 2. The file structure must remain unchanged. The python script uses relative paths to find the Data folder
 3. Install the required Python libraries. All of the necessary libraries can be installed using the following:
 ```text
-conda install geopandas matplotlib scipy shapely pyproj numpy
+conda install numpy scipy matplotlib geopandas shapely pyproj
 ```
 4. Open the `Code` folder and run `final_project_figures.py`
 
