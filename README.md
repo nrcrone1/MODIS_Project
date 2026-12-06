@@ -28,7 +28,6 @@ MODIS_Project/
 │   ├── Caicos_Rrs667_2017_ASO.mat
 │   ├── ibtracs_storms_2002_to_2020.mat
 │   └── Caicos.gpkg
-│   └── GSHHS_shp
 │   └── TSS rasters
 └── Code/
     └── final_project_scipt.py
