@@ -46,6 +46,6 @@ conda install numpy scipy matplotlib geopandas shapely pyproj
 5. Open the `Code` folder and run `final_project_script.py`
 
 ## Data Reproducibility 
-The code provided in `final_project_figures.py` performs all of the python-based data analysis featured in the report for this project. The polygons used to define the study regions around the Caicos platforms were generated using QGIS, a free and open-source GIS software. These polygons are used to mask the TSS data in python, and the resulting matrices were exported to QGIS to produce the final figures. The polygons are available in the `Caicos.gpkg` geopackage and exported TSS files are available in under `/Code/TSS rasters/`.
+The code provided in `final_project_script.py` performs all of the python-based data analysis featured in the report for this project. The polygons used to define the study regions around the Caicos platforms were generated using QGIS, a free and open-source GIS software. These polygons are used to mask the TSS data in python, and the resulting matrices were exported to QGIS to produce the final figures. The polygons are available in the `Caicos.gpkg` geopackage and exported TSS files are available in under `/Code/TSS rasters/`.
 
 
