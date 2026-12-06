@@ -21,16 +21,17 @@ I hypothesize that since tropical cyclones have counterclockwise winds, storms t
 ```text
 MODIS_Project/
 ├── README.md
-├── Data/
-│   ├── Caicos_Rrs667_2004_ASO.mat
-│   ├── Caicos_Rrs667_2008_ASO.mat
-│   ├── Caicos_Rrs667_2011_ASO.mat
-│   ├── Caicos_Rrs667_2017_ASO.mat
-│   ├── ibtracs_storms_2002_to_2020.mat
-│   └── Caicos.gpkg
-│   └── TSS rasters
-└── Code/
-    └── final_project_scipt.py
+├── Code/
+│   └── final_project_scipt.py
+└── Data/
+    ├── Caicos_Rrs667_2004_ASO.mat
+    ├── Caicos_Rrs667_2008_ASO.mat
+    ├── Caicos_Rrs667_2011_ASO.mat
+    ├── Caicos_Rrs667_2017_ASO.mat
+    ├── ibtracs_storms_2002_to_2020.mat
+    ├── Caicos.gpkg
+    └── TSS rasters
+
 ```
 
 ## How to run
