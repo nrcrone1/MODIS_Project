@@ -39,7 +39,7 @@ MODIS_Project/
 1. Download the Data and Code folders from this repository
 2. The file structure must remain unchanged. The python script uses relative paths to find the Data folder
 3. Download the [GSHHS_shp](https://olddominion-my.sharepoint.com/:f:/r/personal/ncron001_odu_edu/Documents/GSHHS_shp?d=w094a8d5ddec2490aba7d8db16bb2d714&csf=1&web=1&e=aPubY9) folder from OneDrive and place it into the Data folder
-4. Install the required Python libraries. All of the necessary libraries can be installed using the following:
+4. Install the required Python libraries to your environment of choice. All of the necessary libraries can be installed using the following:
 ```text
 conda install numpy scipy matplotlib geopandas shapely pyproj
 ```
